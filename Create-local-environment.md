@@ -19,6 +19,6 @@ virtualenv -p python3 venv
 # activate virtual environment
 source venv/bin/activate
 
-# Install requirements of this package
+# Clone and Install requirements of this package
 pip install -r requirements.txt
 ```
