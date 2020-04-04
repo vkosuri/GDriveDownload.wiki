@@ -46,3 +46,6 @@ To experiment https://developers.google.com/oauthplayground
 ### google-auth API
 Supported API https://google-auth.readthedocs.io/en/latest/index.html
 
+### Drive Service
+This service allows scripts to create, find, and modify files and folders in Google Drive. You will get more information from here https://developers.google.com/apps-script/reference/drive
+
