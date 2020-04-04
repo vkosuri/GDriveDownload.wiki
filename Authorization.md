@@ -12,14 +12,25 @@ The Drive API working block diagram
 See more information about Drive API here https://developers.google.com/drive/api/v3/about-sdk
 
 ## OAuth 2.0
-The fundamental building block to access Google drive is [OAuth 2](https://oauth.net/2/) authorization protocol that accesses Google Drive API.
+The fundamental building blocks to access Google drive is setup [OAuth 2](https://oauth.net/2/) API that will available in Google API Console
 
 ### OAuth Grant Types
+By getting OAuth Client key you could able to get access to different google docs.
+
 1. [Authorization Code](https://oauth.net/2/grant-types/authorization-code/)
 1. [PKCE](https://oauth.net/2/pkce/)
 1. [Client Credentials](https://oauth.net/2/grant-types/client-credentials/)
 1. [Device Code](https://oauth.net/2/grant-types/device-code/)
 1. [Refresh Token](https://oauth.net/2/grant-types/refresh-token/)
+
+## Basic checklist to get OAUTH Client Keys
+1. Obtain OAuth 2.0 credentials from the Google API Console. 
+1. Obtain an access token from the Google Authorization Server.
+1. Examine scopes of access granted by the user.
+1. Send the access token to an API.
+1. Refresh the access token, if necessary 
+
+**Don't share or place your secrets in any repository.**
 
 ## Enable Drive API
 To start working the API we should enable Drive API. To enable the Drive API, complete these steps:
@@ -39,7 +50,7 @@ Currently, we are handling only two operations through google drive
 * [Serach files](https://developers.google.com/drive/api/v3/search-files)
 
 
-## Miscellaneous
+## References
 ### OAUTH Playground
 To experiment https://developers.google.com/oauthplayground
 
