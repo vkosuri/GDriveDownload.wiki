@@ -1,6 +1,6 @@
 ## Table of Contents
 1. [About Drive API](#abou-drive-api)
-2. [OAuth 2.0](#oauth-2.0)
+2. [OAuth 2](#oauth-2)
 3. [Enable Drive API](#enable-drive-api)
 4. [Miscellaneous](#miscellaneous)
 
@@ -11,7 +11,7 @@ The Drive API working block diagram
 
 See more information about Drive API here https://developers.google.com/drive/api/v3/about-sdk
 
-## OAuth 2.0
+## OAuth 2
 The fundamental building blocks to access Google drive is setup [OAuth 2](https://oauth.net/2/) API that will available in Google API Console
 
 ### OAuth Grant Types
